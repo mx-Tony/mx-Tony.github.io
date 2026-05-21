@@ -1,0 +1,8 @@
+<script src="{{ '/assets/js/main.min.js' | relative_url }}"></script>
+{% if page.lang == "en" or page.lang == "zh-CN" %}
+  <script src="{{ '/assets/js/en-lazy-sections.js' | relative_url }}"></script>
+  <script src="{{ '/assets/js/en-section-nav.js' | relative_url }}"></script>
+{% endif %}
+
+{% include analytics.html %}
+{% include fetch_google_scholar_stats.html %}

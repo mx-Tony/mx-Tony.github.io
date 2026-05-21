@@ -1,0 +1,26 @@
+# main links links
+main:
+  - title: "简介"
+    url: "#about-me"
+
+  - title: "学历"
+    url: "#education"
+
+  - title: "科研与项目经历"
+    url: "#research-projects"
+
+  - title: "荣誉与奖学金"
+    url: "#honors-scholarships"
+
+main_en:
+  - title: "About"
+    url: "#about-me"
+
+  - title: "Education"
+    url: "#education"
+
+  - title: "Research & Projects"
+    url: "#research-projects"
+
+  - title: "Awards"
+    url: "#honors-scholarships"
